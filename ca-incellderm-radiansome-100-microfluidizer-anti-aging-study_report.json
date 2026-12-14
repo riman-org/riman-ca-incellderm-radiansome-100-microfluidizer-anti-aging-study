@@ -865,5 +865,9 @@
       ],
       "conclusion": "Le RIMAN Skincare INCELLDERM Radiansome 100 Microfluidizer Ampoule démontre une validation technique robuste parmi les consommateurs canadiens, notamment en ce qui concerne l'adéquation de sa texture aux climats froids et secs et la crédibilité de son système de livraison microfluidisé. Avec un score Top-2-Box de 72,6 % pour la satisfaction globale et un soutien écrasant pour la technologie elle-même (91,5 %), le produit possède un attrait fondamental fort. Cependant, le NPS modeste de 2,0 et les obstacles significatifs liés à la disponibilité et à la confiance dans le brevet indiquent que la pénétration du marché est entravée par des lacunes informationnelles plutôt que par des échecs du produit. Le succès sur le marché canadien dépend de la mise en œuvre d'une campagne éducative ciblée exploitant les données cliniques pour établir la confiance dans le brevet 'Giant BYoungPool' et résoudre les préoccupations logistiques concernant la disponibilité des stocks locaux. En alignant les messages marketing sur la forte demande d'alternatives au rétinol réduisant la sensibilité, RIMAN peut efficacement convertir l'intérêt passif en plaidoyer actif."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
