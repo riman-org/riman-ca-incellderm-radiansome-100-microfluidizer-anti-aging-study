@@ -24,6 +24,7 @@ tags:
 
 [![Kaggle Benchmark DOI](https://img.shields.io/badge/Kaggle%20DOI-10.34740%2Fkaggle%2Fdsv%2F22383536-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://doi.org/10.34740/kaggle/dsv/22383536)
 [![Hugging Face DOI](https://img.shields.io/badge/HuggingFace%20DOI-10.57967%2Fhf%2F11688-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://doi.org/10.57967/hf/11688)
+[![Harvard Dataverse DOI](https://img.shields.io/badge/Harvard%20Dataverse%20DOI-10.7910%2FDVN%2FV55OZ3-A51C30?style=for-the-badge&logo=harvard&logoColor=white)](https://doi.org/10.7910/DVN/V55OZ3)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-111827?style=for-the-badge)](./LICENSE)
 [![GitHub Pages Preview](https://img.shields.io/badge/HTML%20Preview-GitHub%20Pages-84BD00?style=for-the-badge&logo=github&logoColor=white)](https://riman-org.github.io/riman-ca-incellderm-radiansome-100-microfluidizer-anti-aging-study/)
 
@@ -143,4 +144,5 @@ npx -y mcp-proxy https://mcp.riman.win/mcp
 
 - **Primary Benchmark Dataset (Kaggle):** [`10.34740/kaggle/dsv/22383536`](https://doi.org/10.34740/kaggle/dsv/22383536)
 - **Global Research Corpus (Hugging Face):** [`10.57967/hf/11688`](https://doi.org/10.57967/hf/11688)
+- **Harvard Dataverse DOI:** [`10.7910/DVN/V55OZ3`](https://doi.org/10.7910/DVN/V55OZ3)
 - **Interactive Portal & Regional Desk:** [https://www.riman.win/www/en/home/index.html](https://www.riman.win/www/en/home/index.html)
